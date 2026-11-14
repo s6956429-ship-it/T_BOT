@@ -72,13 +72,13 @@ PROPERTIES_CONFIG = {
          "command": "خرید پمپ بنزین",
          "price": 400000,
          "profit_per_sec": 1.0,
-     }
+     },
      "restaurant": {
          "name": "رستوران",
          "command": "خرید رستوران",
          "price": 700000,
          "profit_per_sec": 2.0,
-     }
+     },
 }
 
 # تابع اتصال امن به دیتابیس ابری
