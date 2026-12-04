@@ -487,7 +487,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
         return
 
     # --- انتقال وجه ---
-    transfer_match = re.match(r"^انتقال\s+(\d+)", text)
+    transfer_match = re.match(r"^انتقال میویی\s+(\d+)", text)
     if transfer_match:
         amount = int(transfer_match.group(1))
         
