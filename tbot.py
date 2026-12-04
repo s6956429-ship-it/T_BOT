@@ -112,6 +112,36 @@ PROPERTIES_CONFIG = {
          "price": 12000000,
          "profit_per_sec": 50.0,
      },
+     "oil_refinery": {
+         "name": "پالایشگاه نفت",
+         "command": "خرید پالایشگاه نفت",
+         "price": 30000000,
+         "profit_per_sec": 100.0,
+     },
+     "data_center": {
+         "name": "مرکز داده",
+         "command": "خرید مرکز داده",
+         "price": 50000000,
+         "profit_per_sec": 150.0,
+     },
+     "space_x": {
+         "name": "اسپیس ایکس",
+         "command": "خرید اسپیس ایکس",
+         "price": 100000000,
+         "profit_per_sec": 250.0,
+     },
+     "space_station": {
+         "name": "ایستگاه فضایی",
+         "command": "خرید ایستگاه فضایی",
+         "price": 200000000,
+         "profit_per_sec": 350.0,
+     },
+     "mars_base": {
+         "name": "پایگاه مریخ",
+         "command": "خرید پایگاه مریخ",
+         "price": 800000000,
+         "profit_per_sec": 800.0,
+     },
 }
 
 # تابع اتصال امن به دیتابیس ابری
